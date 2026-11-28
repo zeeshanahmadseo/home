@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the Sitemap URL below with your exact GitHub Pages or custom domain URL after deployment
+Sitemap: https://zeeshanahmadseo.github.io/sitemap.xml

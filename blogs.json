@@ -1,0 +1,50 @@
+{
+  "author": {
+    "name": "Zeeshan Ahmad",
+    "role": "SEO Expert & SEO Consultant",
+    "location": "Lahore, Pakistan",
+    "url": "index.html",
+    "image": "assets/images/zeeshan-ahmad.webp"
+  },
+  "posts": [
+    {
+      "id": "technical-seo-audit-checklist",
+      "title": "Complete Technical SEO Audit Checklist for Higher Crawlability & Indexing",
+      "slug": "technical-seo-audit-checklist",
+      "url": "blog/technical-seo-audit-checklist.html",
+      "category": "Technical SEO",
+      "publishedDate": "2026-11-10",
+      "updatedDate": "2026-11-20",
+      "readTime": "7 min read",
+      "image": "assets/images/blog/technical-seo-checklist.webp",
+      "imageAlt": "Technical SEO Audit Checklist chart and metrics by Zeeshan Ahmad",
+      "excerpt": "A step-by-step technical SEO audit framework covering robots.txt, XML sitemaps, canonical tags, Core Web Vitals, internal architecture, and structured data."
+    },
+    {
+      "id": "local-seo-strategy-lahore-businesses",
+      "title": "Local SEO Strategy for Businesses in Lahore: Ranking in Search & Map Pack",
+      "slug": "local-seo-strategy-lahore-businesses",
+      "url": "blog/local-seo-strategy-lahore-businesses.html",
+      "category": "Local SEO",
+      "publishedDate": "2026-10-24",
+      "updatedDate": "2026-11-15",
+      "readTime": "6 min read",
+      "image": "assets/images/blog/local-seo-lahore-guide.webp",
+      "imageAlt": "Local SEO Strategy for Lahore Businesses illustration",
+      "excerpt": "Learn how service companies, clinics, e-commerce brands, and agencies in Lahore can capture high-intent local search traffic through localized landing pages and Google Business optimization."
+    },
+    {
+      "id": "optimizing-content-for-ai-search-engines",
+      "title": "How to Optimize Website Content for Google AI Overviews, ChatGPT & Perplexity",
+      "slug": "optimizing-content-for-ai-search-engines",
+      "url": "blog/optimizing-content-for-ai-search-engines.html",
+      "category": "AI Search & Content",
+      "publishedDate": "2026-10-08",
+      "updatedDate": "2026-11-18",
+      "readTime": "8 min read",
+      "image": "assets/images/blog/ai-search-geo-optimization.webp",
+      "imageAlt": "Optimizing Content for AI Search Engines visual",
+      "excerpt": "Discover practical entity optimization, clear Q&A formatting, schema markup, and topical authority principles that help AI answer engines understand and cite your pages."
+    }
+  ]
+}
