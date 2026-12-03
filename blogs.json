@@ -45,10 +45,8 @@
       "image": "assets/images/blog/ai-search-geo-optimization.webp",
       "imageAlt": "Optimizing Content for AI Search Engines visual",
       "excerpt": "Discover practical entity optimization, clear Q&A formatting, schema markup, and topical authority principles that help AI answer engines understand and cite your pages."
-    }
-  ]
-},
-{
+    },
+    {
   "id": "why-business-needs-professional-seo-expert",
   "title": "Why Your Business Needs a Professional SEO Expert",
   "slug": "why-business-needs-professional-seo-expert",
@@ -61,3 +59,4 @@
   "imageAlt": "",
   "excerpt": ""
 }
+  
