@@ -69,11 +69,14 @@
   }
 
   function renderBlogCard(post) {
+    var thumbnail = post.image
+      ? '<a href="' + escapeHTML(post.url) + '" class="blog-thumb" aria-label="Read ' + escapeHTML(post.title) + '">' +
+          '<img src="' + escapeHTML(post.image) + '" alt="' + escapeHTML(post.imageAlt || post.title) + '" width="1200" height="675" loading="lazy">' +
+        '</a>'
+      : '';
     return (
       '<article class="blog-card" data-category="' + escapeHTML(post.category) + '">' +
-        '<a href="' + escapeHTML(post.url) + '" class="blog-thumb" aria-label="Read ' + escapeHTML(post.title) + '">' +
-          '<img src="' + escapeHTML(post.image) + '" alt="' + escapeHTML(post.imageAlt || post.title) + '" width="1200" height="675" loading="lazy">' +
-        '</a>' +
+        thumbnail +
         '<div class="blog-body">' +
           '<div class="blog-meta">' +
             '<span class="blog-tag">' + escapeHTML(post.category) + '</span>' +
