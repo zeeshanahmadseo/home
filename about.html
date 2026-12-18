@@ -24,6 +24,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.min.css">
+  <style>
+.about-page .about-hero{padding:88px 0 96px}.about-page .about-hero h1{max-width:900px;font-size:clamp(2.35rem,5vw,3.65rem);line-height:1.13;margin:8px 0 22px}.about-page .about-hero .hero-lead{max-width:690px;line-height:1.8}.about-page .about-section{padding:76px 0}.about-page .about-section .container{max-width:1120px}.about-page .about-section .section-heading{max-width:760px;margin:0 0 24px}.about-page .about-section .section-heading h2{font-size:clamp(1.65rem,3vw,2.15rem);margin-bottom:14px}.about-page .about-section p{max-width:940px;color:#475569;font-size:1rem;line-height:1.85;margin-bottom:14px}.about-page .about-skills{background:#f1f5f9}.about-page .about-skills .services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}.about-page .about-skills .service-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:26px;min-height:170px;box-shadow:0 5px 20px rgba(15,23,42,.045)}.about-page .about-skills .service-card h3{font-size:1.12rem;margin-bottom:10px}.about-page .about-skills .service-card p{font-size:.94rem;line-height:1.7;margin:0}.about-page .about-process{max-width:900px;margin:28px 0 0;padding:0;list-style:none;counter-reset:steps;display:grid;gap:14px}.about-page .about-process li{counter-increment:steps;position:relative;padding:18px 22px 18px 66px;background:#fff;border:1px solid #e2e8f0;border-radius:12px;line-height:1.7;color:#334155}.about-page .about-process li:before{content:counter(steps);position:absolute;left:20px;top:17px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#eaf1ff;color:#2563eb;font-weight:800}.about-page .about-contact{padding:58px 0}.about-page .about-contact h2{font-size:clamp(1.6rem,3vw,2rem);margin:12px 0}@media(max-width:800px){.about-page .about-skills .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-page .about-hero{padding:68px 0 76px}}@media(max-width:540px){.about-page .about-skills .services-grid{grid-template-columns:1fr}.about-page .about-section{padding:54px 0}.about-page .about-skills .service-card{min-height:0}.about-page .about-process li{padding:16px 16px 16px 58px}}
+</style>
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -35,7 +38,7 @@
   }
   </script>
 </head>
-<body>
+<body class="about-page">
   <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header">
     <div class="container header-inner">
@@ -61,7 +64,7 @@
     </div>
   </header>
   <main id="main-content">
-    <section class="hero bg-navy-gradient">
+    <section class="hero bg-navy-gradient about-hero">
       <div class="container">
         <span class="eyebrow">A little about me</span>
         <h1>I’m Zeeshan Ahmad, an SEO Expert and Web Developer</h1>
@@ -72,7 +75,7 @@
         </div>
       </div>
     </section>
-    <section class="section">
+    <section class="section about-section">
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">Who I am</span>
@@ -82,20 +85,20 @@
         <p>Good SEO starts with understanding a business, its audience and the purpose of each page. I review how a website is crawled and indexed, how its pages are structured, what people search for and whether the content answers their needs. Recommendations are based on research and the website’s actual condition—not keyword stuffing, shortcuts or ranking guarantees.</p>
       </div>
     </section>
-    <section class="section-padding bg-light">
+    <section class="section about-section about-skills">
       <div class="container">
         <div class="section-heading">
           <span class="eyebrow">What I work on</span>
           <h2>SEO and Website Development Skills</h2>
         </div>
-        <div class="grid-3 about-skills-grid">
-          <article class="card about-skill-card"><h3>Technical SEO</h3><p>Reviewing crawlability, indexation, site structure, page performance and technical issues that can affect search visibility.</p></article>
-          <article class="card about-skill-card"><h3>On-Page SEO</h3><p>Improving page structure, titles, headings, internal links and content relevance around the intended search topic.</p></article>
-          <article class="card about-skill-card"><h3>Keyword Research</h3><p>Researching search demand, intent and relevant keyword opportunities to help plan pages and content.</p></article>
-          <article class="card about-skill-card"><h3>Content Strategy</h3><p>Planning useful content that addresses audience questions, supports topical coverage and fits the website's goals.</p></article>
-          <article class="card about-skill-card"><h3>Off-Page SEO</h3><p>Supporting website authority through relevant, quality-focused link acquisition and off-page analysis.</p></article>
-          <article class="card about-skill-card"><h3>Website Development</h3><p>Building and improving business websites with clear structure, responsive layouts and SEO-friendly foundations.</p></article>
-          <article class="card about-skill-card"><h3>SEO for AI Search</h3><p>Structuring clear, helpful information so it can be understood across modern search experiences.</p></article>
+        <div class="services-grid">
+          <article class="service-card"><h3>Technical SEO</h3><p>Reviewing crawlability, indexation, site structure, page performance and technical issues that can affect search visibility.</p></article>
+          <article class="service-card"><h3>On-Page SEO</h3><p>Improving page structure, titles, headings, internal links and content relevance around the intended search topic.</p></article>
+          <article class="service-card"><h3>Keyword Research</h3><p>Researching search demand, intent and relevant keyword opportunities to help plan pages and content.</p></article>
+          <article class="service-card"><h3>Content Strategy</h3><p>Planning useful content that addresses audience questions, supports topical coverage and fits the website's goals.</p></article>
+          <article class="service-card"><h3>Off-Page SEO</h3><p>Supporting website authority through relevant, quality-focused link acquisition and off-page analysis.</p></article>
+          <article class="service-card"><h3>Website Development</h3><p>Building and improving business websites with clear structure, responsive layouts and SEO-friendly foundations.</p></article>
+          <article class="service-card"><h3>SEO for AI Search</h3><p>Structuring clear, helpful information so it can be understood across modern search experiences.</p></article>
         </div>
       </div>
     </section>
@@ -105,7 +108,7 @@
           <span class="eyebrow">My approach</span>
           <h2>Research First. Prioritize. Improve. Measure.</h2>
         </div>
-        <ol class="about-process-list">
+        <ol class="about-process">
           <li><strong>Understand the business:</strong> clarify the audience, services, goals and website context.</li>
           <li><strong>Research search intent:</strong> examine relevant queries and the type of pages searchers expect.</li>
           <li><strong>Audit the website:</strong> identify technical, on-page and content issues that matter.</li>
@@ -114,7 +117,7 @@
         </ol>
       </div>
     </section>
-    <section class="section-padding bg-navy-gradient">
+    <section class="section about-contact bg-navy-gradient">
       <div class="container">
         <span class="eyebrow">Let's talk</span>
         <h2>Have an SEO project in mind?</h2>
