@@ -8,6 +8,19 @@
   },
   "posts": [
     {
+      "id": "how-seo-expert-improves-traffic-rankings",
+      "title": "How the Best SEO Expert in Lahore Improves Website Traffic and Google Rankings",
+      "slug": "how-seo-expert-improves-traffic-rankings",
+      "url": "blog/how-seo-expert-improves-traffic-rankings.html",
+      "category": "SEO",
+      "publishedDate": "2026-12-21",
+      "updatedDate": "2026-12-21",
+      "readTime": "8 min read",
+      "image": "assets/images/blog/business-analytics-at-work.webp",
+      "imageAlt": "SEO specialist reviewing business analytics and website traffic growth",
+      "excerpt": "Learn how audits, technical improvements, search-intent research, better pages and local visibility work together to attract relevant visitors and enquiries."
+    },
+    {
       "id": "technical-seo-audit-checklist",
       "title": "Complete Technical SEO Audit Checklist for Higher Crawlability & Indexing",
       "slug": "technical-seo-audit-checklist",
